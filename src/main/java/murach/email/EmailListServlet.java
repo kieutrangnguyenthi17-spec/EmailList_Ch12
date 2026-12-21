@@ -1,7 +1,7 @@
 package murach.email;
 
 import java.io.IOException;
-import java.util.ArrayList;
+import java.util.List;
 
 import javax.servlet.ServletException;
 import javax.servlet.http.HttpServlet;
@@ -55,7 +55,7 @@ public class EmailListServlet extends HttpServlet  {
             request.setAttribute("user", user);
             request.setAttribute("message", message);
 
-            ArrayList<User> users = UserDB.selectUsers();
+            List<User> users = UserDB.selectUsers();
             request.setAttribute("users", users);
         }
         // forward request and response objects to specified URL - Đi từ trang này sang trang khác vẫn giữ nguyên nội dung = RequestDispatcher
